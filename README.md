@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="QR and Barcode Scanner — a native Android scanner and QR generator, offline and on-device" width="100%">
+  <img src=".github/assets/banner.jpg" alt="QR and Barcode Scanner — a native Android scanner and QR generator, offline and on-device" width="100%">
 </p>
 
 <h1 align="center">QR &amp; Barcode Scanner</h1>
